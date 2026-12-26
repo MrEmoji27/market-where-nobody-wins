@@ -1,0 +1,9 @@
+{
+ "match": {"markets": 7, "trades": 1596},
+ "walk_forward": {"early": 180, "trades": 246, "distinct": 92},
+ "ema": {"crossings": 49, "trades": 0},
+ "drawdown": {"true": 50, "reported": 5},
+ "exposure": {"held": 40, "bars": 41, "reported": 24.4},
+ "align": {"days": 100},
+ "rsi": {"mean_gap": 6.4, "disagree_pct": 14.8}
+}
